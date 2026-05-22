@@ -1,0 +1,136 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--header-height);
+  background-color: var(--lava-deep);
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo {
+  font-size: 2rem;
+}
+
+.name {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--snow-cap);
+  letter-spacing: 0.5px;
+}
+
+.tagline {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--ash-grey);
+}
+
+.nav {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btnOutline {
+  padding: 0.45rem 1rem;
+  border: 1.5px solid var(--crater-orange);
+  border-radius: var(--border-radius);
+  color: var(--crater-orange);
+  font-size: 0.875rem;
+  background: transparent;
+  transition: var(--transition);
+}
+
+.btnOutline:hover {
+  background: var(--crater-orange);
+  color: var(--snow-cap);
+}
+
+.btnPrimary {
+  padding: 0.45rem 1rem;
+  background: var(--crater-orange);
+  border-radius: var(--border-radius);
+  color: var(--snow-cap);
+  font-size: 0.875rem;
+  transition: var(--transition);
+}
+
+.btnPrimary:hover {
+  background: var(--summit-glow);
+  color: var(--obsidian);
+}
+
+.avatarContainer {
+  position: relative;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--crater-orange);
+  color: var(--snow-cap);
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid var(--ash-grey);
+  border-radius: 4px;
+  margin-top: 0.5rem;
+  min-width: 160px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  z-index: 101;
+}
+
+.menuItem {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.875rem;
+  transition: background-color 0.2s;
+}
+
+.menuItem:hover {
+  background-color: #f0f0f0;
+}
+
+@media (max-width: 480px) {
+  .tagline { display: none; }
+  .btnOutline { display: none; }
+}

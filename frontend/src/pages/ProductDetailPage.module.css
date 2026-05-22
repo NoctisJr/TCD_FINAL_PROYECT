@@ -1,0 +1,94 @@
+.main {
+  margin-top: var(--header-height);
+  min-height: calc(100vh - var(--header-height));
+}
+
+.detailHeader {
+  width: 100%;
+  background: var(--lava-deep);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--snow-cap);
+}
+
+.backBtn {
+  color: var(--summit-glow);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--summit-glow);
+  border-radius: var(--border-radius);
+  background: transparent;
+  transition: var(--transition);
+}
+
+.backBtn:hover {
+  background: var(--summit-glow);
+  color: var(--obsidian);
+}
+
+.content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.info {
+  margin-top: 1.5rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.badge {
+  padding: 0.35rem 0.875rem;
+  background: var(--snow-cap);
+  border: 1.5px solid var(--ash-grey);
+  border-radius: 50px;
+  font-size: 0.875rem;
+  color: var(--obsidian);
+}
+
+.price {
+  border-color: var(--crater-orange);
+  color: var(--crater-orange);
+  font-weight: 700;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--obsidian);
+  margin-bottom: 1.5rem;
+}
+
+.reserveBtn {
+  padding: 0.75rem 2rem;
+  background: var(--crater-orange);
+  color: var(--snow-cap);
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.reserveBtn:hover {
+  background: var(--lava-deep);
+}
+
+.state {
+  text-align: center;
+  padding: 4rem;
+  color: var(--ash-grey);
+}

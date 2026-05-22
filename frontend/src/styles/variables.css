@@ -1,0 +1,15 @@
+:root {
+  --lava-deep: #1A0A00;
+  --crater-orange: #C94A1A;
+  --summit-glow: #E8A050;
+  --pumice: #F2EDE8;
+  --ash-grey: #8C8070;
+  --snow-cap: #FAFAF8;
+  --obsidian: #2C1A10;
+  --eruption-red: #B22222;
+  --mossy-slope: #4A7A3A;
+
+  --header-height: 64px;
+  --border-radius: 8px;
+  --transition: 0.2s ease;
+}

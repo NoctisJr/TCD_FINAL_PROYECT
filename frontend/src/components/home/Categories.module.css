@@ -1,0 +1,40 @@
+.section {
+  background: var(--pumice);
+  padding: 1.5rem 1.5rem;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ash-grey);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+}
+
+.chips {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  padding: 0.4rem 1rem;
+  border: 1.5px solid var(--crater-orange);
+  border-radius: 50px;
+  font-size: 0.875rem;
+  color: var(--crater-orange);
+  font-weight: 500;
+  transition: var(--transition);
+  background: transparent;
+}
+
+.chip:hover {
+  background: var(--crater-orange);
+  color: var(--snow-cap);
+}

@@ -1,0 +1,33 @@
+.section {
+  padding: 2rem 1.5rem 3rem;
+  background: var(--pumice);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--obsidian);
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.state {
+  text-align: center;
+  padding: 3rem;
+  color: var(--ash-grey);
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,33 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1.5rem 0;
+}
+
+.btn {
+  padding: 0.4rem 0.75rem;
+  border: 1.5px solid var(--crater-orange);
+  border-radius: var(--border-radius);
+  color: var(--crater-orange);
+  font-size: 0.875rem;
+  transition: var(--transition);
+  background: transparent;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--crater-orange);
+  color: var(--snow-cap);
+}
+
+.btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.info {
+  font-size: 0.875rem;
+  color: var(--obsidian);
+  padding: 0 0.5rem;
+}

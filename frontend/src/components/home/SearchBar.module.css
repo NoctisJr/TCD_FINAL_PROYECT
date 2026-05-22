@@ -1,0 +1,51 @@
+.section {
+  background: linear-gradient(135deg, var(--lava-deep) 0%, var(--crater-orange) 100%);
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+}
+
+.inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--snow-cap);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 1.5rem;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  background: var(--snow-cap);
+  border-radius: 50px;
+  padding: 0.5rem 1.25rem;
+  gap: 0.5rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+.icon {
+  font-size: 1.1rem;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: transparent;
+  color: var(--obsidian);
+}
+
+@media (max-width: 480px) {
+  .title { font-size: 1.5rem; }
+}

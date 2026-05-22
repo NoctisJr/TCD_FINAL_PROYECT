@@ -1,0 +1,101 @@
+.wrapper {
+  width: 100%;
+}
+
+.gallery {
+  display: flex;
+  height: 420px;
+  gap: 4px;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.primaryWrapper {
+  flex: 1;
+  overflow: hidden;
+}
+
+.primaryImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.secondaryWrapper {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 4px;
+  position: relative;
+}
+
+.secondaryImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.viewMore {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  background: rgba(0,0,0,0.65);
+  color: var(--snow-cap);
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--border-radius);
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.viewMore:hover {
+  background: var(--crater-orange);
+}
+
+.allImages {
+  background: var(--lava-deep);
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+}
+
+.closeBtn {
+  color: var(--snow-cap);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--ash-grey);
+  border-radius: var(--border-radius);
+  background: transparent;
+  transition: var(--transition);
+}
+
+.closeBtn:hover {
+  background: var(--crater-orange);
+}
+
+.allGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+}
+
+.allImage {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    flex-direction: column;
+    height: auto;
+  }
+  .primaryWrapper { height: 260px; }
+  .secondaryWrapper {
+    height: 160px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr;
+  }
+}
